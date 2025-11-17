@@ -1,5 +1,7 @@
 # Windows
 
+## Tools
+
 ## CLI
 
 ## VS Code
@@ -8,11 +10,15 @@
 
 # Linux
 
+## Tools
+
 ## CLI
 
 ## VS Code
 
 # Mac OS
+
+## Tools
 
 ## CLI
 
