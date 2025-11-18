@@ -36,7 +36,7 @@ git clone https://github.com/<your-username>/druid.git
 ```bash
 cd druid
 ```
-<img alt="image" src="https://github.com/user-attachments/assets/7892f48c-381b-473b-a390-e11e57100730" />
+<img alt="image" src="https://github.com/user-attachments/assets/9b3eeebb-bdb7-40b7-9a59-fd900fa22e5c" />
 
 
 
