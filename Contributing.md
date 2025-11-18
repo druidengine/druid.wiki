@@ -25,5 +25,5 @@ Before you start:
 <img alt="image" src="https://github.com/user-attachments/assets/81932a52-9d27-4b9f-b0e1-4e9e0c9937c6" />
 
 ## Clone your fork
-
+From your machine: 
 
