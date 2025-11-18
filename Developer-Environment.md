@@ -90,11 +90,12 @@
 ## Visual Studio Code
 
 1. **Install VS Code:**
+   [x64](https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64)
+   [arm64](https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-arm64)
+
    ```bash
-   sudo apt update
-   sudo apt install wget gpg
-   wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor | sudo tee /usr/share/keyrings/ms_vscode_key.gpg > /dev/null
-   echo "deb [arch=amd64 signed-by=/usr/share/keyrings/ms_vscode_key.gpg] https://packages.microsoft.com/repos/vscode stable main" | sudo tee /etc/apt/sources.list.d/vscode.list
-   sudo apt update
-   sudo apt install code
+   wget https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64
+   sudo dpkg -i code_1.106.1-1763289434_arm64.deb
+   ```
+
 
