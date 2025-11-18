@@ -38,6 +38,9 @@ cd druid
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/9b3eeebb-bdb7-40b7-9a59-fd900fa22e5c" />
 
+## Add the upstream remote
+This allows you to pull in updates from the original repository.
+
 
 
 
