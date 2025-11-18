@@ -66,6 +66,8 @@
      ```
    - The installed version should appear.
 
+<img alt="image" src="https://github.com/user-attachments/assets/946e5770-1c09-4886-a397-1c49f9bcc213" />
+
 ---
 
 ### Ninja
