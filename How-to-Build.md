@@ -1,6 +1,6 @@
 # Windows
 
-## Tools
+## Acquire Tools
 
 ### Visual Studio 2022
 
@@ -21,6 +21,70 @@
    - If the project builds and runs successfully, the C++ environment is correctly installed.
 
 <img alt="Visual Studio Installer" src="https://github.com/user-attachments/assets/ed389973-425b-4486-99bf-cfb59a93a14e" />
+
+
+---
+
+### Git
+
+1. **Download Git:**
+   - Go to the [Git Downloads](https://git-scm.com/download/win) page.
+   - Click **Download** to get the latest Windows installer.
+
+2. **Install Git:**
+   - Run the installer.
+   - Accept default options unless you have specific preferences (e.g., using Git from the command line and third-party software).
+
+3. **Verify Installation:**
+   - Open Command Prompt or PowerShell.
+   - Run:
+     ```cmd
+     git --version
+     ```
+   - You should see the installed Git version.
+
+---
+
+### CMake
+
+1. **Download CMake:**
+   - Go to the [CMake Downloads](https://cmake.org/download/) page.
+   - Download the **Windows x64 Installer**.
+
+2. **Install CMake:**
+   - Run the installer.
+   - Ensure the option **Add CMake to the system PATH for all users** is checked.
+   - Complete the installation.
+
+3. **Verify Installation:**
+   - Open Command Prompt or PowerShell.
+   - Run:
+     ```cmd
+     cmake --version
+     ```
+   - The installed version should appear.
+
+---
+
+### Ninja
+
+1. **Download Ninja:**
+   - Go to the [Ninja GitHub Releases](https://github.com/ninja-build/ninja/releases) page.
+   - Download the latest **ninja-win.zip**.
+
+2. **Install Ninja:**
+   - Extract `ninja.exe` to a folder, e.g., `C:\Tools\ninja`.
+   - Add this folder to your system **PATH**:
+     - Open Start → search **Environment Variables** → Edit system environment variables.
+     - Under **System Variables**, select **Path** → **Edit** → **New**, then paste the Ninja folder path.
+
+3. **Verify Installation:**
+   - Open Command Prompt or PowerShell.
+   - Run:
+     ```cmd
+     ninja --version
+     ```
+   - The installed version should appear.
 
 ## CLI
 
