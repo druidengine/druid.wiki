@@ -162,6 +162,8 @@ ninja --version
 
 ## Brew
 
+It is recommended that [homebrew](https://brew.sh/) is used to install all necessary tools as the automated CI/CD pipelines do the same.
+
 ## Clang
 
 ## Visual Studio Code
