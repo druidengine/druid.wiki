@@ -2,7 +2,7 @@
 
 ## Tools
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/ed389973-425b-4486-99bf-cfb59a93a14e" />
+<img alt="image" src="https://github.com/user-attachments/assets/ed389973-425b-4486-99bf-cfb59a93a14e" />
 
 
 ## CLI
