@@ -82,7 +82,3 @@
    - The installed version should appear.
 
 <img alt="image" src="https://github.com/user-attachments/assets/381b1130-9109-46df-9435-012ecbf0aab2" />
-
-# Linux
-
-# Mac OS
