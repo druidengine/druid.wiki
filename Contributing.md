@@ -26,11 +26,19 @@ Before you start:
 
 ## Clone your fork
 From your machine, open BASH/Powershell:
-- Clone your fork:
-  ```bash
-  git clone https://github.com/<your-username>/druid.git
-  ```
+1. Clone your fork:
+```bash
+git clone https://github.com/<your-username>/druid.git
+```
 <img alt="image" src="https://github.com/user-attachments/assets/914633a1-3ab7-4e82-b0f3-397201e61ccf" />
+
+2. Change directories into your fork.
+```bash
+cd druid
+```
+<img alt="image" src="https://github.com/user-attachments/assets/7892f48c-381b-473b-a390-e11e57100730" />
+
+
 
 
 
