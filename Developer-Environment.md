@@ -89,6 +89,13 @@
 
 Follow installation instructions found [here](https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux).
 
+Verify installation by running vscode:
+
+```bash
+code
+```
+<img alt="image" src="https://github.com/user-attachments/assets/3a13d96d-70b8-41e3-ac3b-5c0a8e439828" />
+
 
 
 
