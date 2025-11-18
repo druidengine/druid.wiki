@@ -158,7 +158,17 @@ ninja --version
 <img alt="image" src="https://github.com/user-attachments/assets/f6fe793a-a921-4681-8acf-1b425a6d19a6" />
 
 
+# Mac OS
 
+## Brew
+
+## Clang
+
+## Visual Studio Code
+
+## CMake
+
+## Ninja
 
 
 
