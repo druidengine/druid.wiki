@@ -18,6 +18,6 @@ Before you start:
 3. Next, click the **`Owner`** button to create the destination of the new fork. Select your username as the destination.
 <img width="954" height="709" alt="image" src="https://github.com/user-attachments/assets/bbf66d36-deaa-4e3d-be9d-fff94adbbceb" />
 
-4. Finally, click the **`Create fork`** button at the bottom-right corner to create the new fork. GitHub will create your own copy of the repo at `https://github.com/<your-username>/druid`
+4. Finally, click the **`Create fork`** button at the bottom-right corner to create the new fork. GitHub will create a copy of the druid repo at `https://github.com/<your-username>/druid`
 <img width="954" height="709" alt="image" src="https://github.com/user-attachments/assets/4ff2013a-d9c3-4f65-bd74-c6fbccb8f81b" />
 
