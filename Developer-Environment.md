@@ -113,13 +113,13 @@ git --version
 
 ## GCC
 
-Install g++
+1. **Install g++:**
 
 ```bash
 sudo apt install g++
 ```
 
-Verify version
+2. **Verify version:**
 
 ```bash
 g++ --version
@@ -129,12 +129,12 @@ g++ --version
 
 ## CMake
 
-Install cmake
+1. **Install cmake:**
 
 ```bash
 sudo apt install cmake-gui
 ```
-Verify version
+2. **Verify version:**
 
 ```bash
 cmake --version
