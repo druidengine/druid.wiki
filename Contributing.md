@@ -8,6 +8,6 @@ This document walks you through the typical GitHub workflow for contributing to 
 
 Replace OWNER/REPO and similar placeholders with the actual values for this project.
 
-## 1. Prerequisites 
+## Prerequisites 
 Before you start: 
 * Complete the required setup for your [development environment](https://github.com/druidengine/druid/wiki/Developer-Environment)
