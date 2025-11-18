@@ -141,6 +141,24 @@ cmake --version
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/b3f9ea12-1f55-4099-a48d-ec82bb166d66" />
 
+## Ninja
+
+1. **Install ninja:**
+
+```bash
+sudo apt install ninja-build
+```
+
+2. **Verify version:**
+
+```bash
+ninja --version
+```
+
+<img alt="image" src="https://github.com/user-attachments/assets/f6fe793a-a921-4681-8acf-1b425a6d19a6" />
+
+
+
 
 
 
