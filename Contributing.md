@@ -25,10 +25,12 @@ Before you start:
 <img alt="image" src="https://github.com/user-attachments/assets/81932a52-9d27-4b9f-b0e1-4e9e0c9937c6" />
 
 ## Clone your fork
-From your machine:
-- clone your fork:
-```bash
-git clone https://github.com/<your-username>/druid.git
-```
+From your machine, open BASH/Powershell:
+- Clone your fork:
+  ```bash
+  git clone https://github.com/<your-username>/druid.git
+  ```
+<img alt="image" src="https://github.com/user-attachments/assets/914633a1-3ab7-4e82-b0f3-397201e61ccf" />
+
 
 
