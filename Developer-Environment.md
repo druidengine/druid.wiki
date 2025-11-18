@@ -82,3 +82,19 @@
    - The installed version should appear.
 
 <img alt="image" src="https://github.com/user-attachments/assets/381b1130-9109-46df-9435-012ecbf0aab2" />
+
+# Linux (Ubuntu)
+
+# Linux (Ubuntu)
+
+## Visual Studio Code
+
+1. **Install VS Code:**
+   ```bash
+   sudo apt update
+   sudo apt install wget gpg
+   wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor | sudo tee /usr/share/keyrings/ms_vscode_key.gpg > /dev/null
+   echo "deb [arch=amd64 signed-by=/usr/share/keyrings/ms_vscode_key.gpg] https://packages.microsoft.com/repos/vscode stable main" | sudo tee /etc/apt/sources.list.d/vscode.list
+   sudo apt update
+   sudo apt install code
+
