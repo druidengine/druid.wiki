@@ -85,6 +85,22 @@
 
 # Linux (Ubuntu)
 
+## GCC
+
+1. **Install g++:**
+
+```bash
+sudo apt install g++
+```
+
+2. **Verify version:**
+
+```bash
+g++ --version
+```
+
+<img alt="image" src="https://github.com/user-attachments/assets/098881d2-d6be-49ec-9ad1-329f66da9bd4" />
+
 ## Visual Studio Code
 
 Follow installation instructions found [here](https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux).
@@ -110,22 +126,6 @@ git --version
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/d73edc97-5c10-41e5-8d4c-0305839f3ae0" />
 
-
-## GCC
-
-1. **Install g++:**
-
-```bash
-sudo apt install g++
-```
-
-2. **Verify version:**
-
-```bash
-g++ --version
-```
-
-<img alt="image" src="https://github.com/user-attachments/assets/098881d2-d6be-49ec-9ad1-329f66da9bd4" />
 
 ## CMake
 
