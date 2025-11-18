@@ -7,3 +7,7 @@ This document walks you through the typical GitHub workflow for contributing to 
 5. ****Link your PR to an issue****
 
 Replace OWNER/REPO and similar placeholders with the actual values for this project.
+
+## 1. Prerequisites 
+Before you start: 
+* You have completed the required setup for your [development environment](url)
