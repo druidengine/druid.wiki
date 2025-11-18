@@ -112,6 +112,23 @@ g++ --version
 
 <img alt="image" src="https://github.com/user-attachments/assets/098881d2-d6be-49ec-9ad1-329f66da9bd4" />
 
+## CMake
+
+Install cmake
+
+```bash
+sudo apt install cmake-gui
+```
+Verify version
+
+```bash
+cmake --version
+```
+<img alt="image" src="https://github.com/user-attachments/assets/b3f9ea12-1f55-4099-a48d-ec82bb166d66" />
+
+
+
+
 
 
 
