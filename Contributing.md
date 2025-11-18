@@ -10,4 +10,4 @@ Replace OWNER/REPO and similar placeholders with the actual values for this proj
 
 ## 1. Prerequisites 
 Before you start: 
-* You have completed the required setup for your [development environment](url)
+* You have completed the required setup for your [development environment](https://github.com/druidengine/druid/wiki/Developer-Environment)
