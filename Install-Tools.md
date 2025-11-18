@@ -1,8 +1,6 @@
 # Windows
 
-## Acquire Tools
-
-### Visual Studio 2022
+## Visual Studio 2022
 
 1. **Download Visual Studio 2022:**
    - Go to the [Visual Studio Downloads](https://visualstudio.microsoft.com/downloads/) page.
@@ -22,10 +20,7 @@
 
 <img alt="Visual Studio Installer" src="https://github.com/user-attachments/assets/ed389973-425b-4486-99bf-cfb59a93a14e" />
 
-
----
-
-### Git
+## Git
 
 1. **Download Git:**
    - Go to the [Git Downloads](https://git-scm.com/download/win) page.
@@ -45,9 +40,7 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/7684a959-6e69-4a87-9e15-21883df3f45f" />
 
----
-
-### CMake
+## CMake
 
 1. **Download CMake:**
    - Go to the [CMake Downloads](https://cmake.org/download/) page.
@@ -68,9 +61,7 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/946e5770-1c09-4886-a397-1c49f9bcc213" />
 
----
-
-### Ninja
+## Ninja
 
 1. **Download Ninja:**
    - Go to the [Ninja GitHub Releases](https://github.com/ninja-build/ninja/releases) page.
@@ -92,26 +83,6 @@
 
 <img alt="image" src="https://github.com/user-attachments/assets/381b1130-9109-46df-9435-012ecbf0aab2" />
 
-## CLI
-
-## VS Code
-
-## Visual Studio
-
 # Linux
 
-## Tools
-
-## CLI
-
-## VS Code
-
 # Mac OS
-
-## Tools
-
-## CLI
-
-## VS Code
-
-## CLion
