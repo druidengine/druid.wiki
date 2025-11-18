@@ -16,6 +16,6 @@ Before you start:
 <img width="954" height="709" alt="image" src="https://github.com/user-attachments/assets/61a07376-bade-4538-ba26-9c1d72c0efd6" />
 
 3. Click the **Choose an owner** button to choose the owner of the new fork. Select your username as the owner.
-<img width="954" height="709" alt="image" src="https://github.com/user-attachments/assets/dc508003-e9a2-4013-99a3-b985615df6c3" />
+<img width="954" height="709" alt="image" src="https://github.com/user-attachments/assets/bbf66d36-deaa-4e3d-be9d-fff94adbbceb" />
 
-4. 
+4. Next
