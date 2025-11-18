@@ -24,4 +24,6 @@ Before you start:
 5. Ensure the creation of the fork was successful. Check that the top-left corner has **`your-username / druid`**.
 <img alt="image" src="https://github.com/user-attachments/assets/81932a52-9d27-4b9f-b0e1-4e9e0c9937c6" />
 
+## Clone your fork
+
 
