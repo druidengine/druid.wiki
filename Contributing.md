@@ -12,4 +12,10 @@ Before you start:
 
 ## Fork the repository
 1. Go to the GitHub page of [druid](https://github.com/druidengine/druid)
-2. Click the **Fork** button in the top-right corner
+2. Click the **Fork** button in the top-right corner to create a new fork
+<img width="954" height="709" alt="image" src="https://github.com/user-attachments/assets/61a07376-bade-4538-ba26-9c1d72c0efd6" />
+
+3. Click the **Choose an owner** button to choose the owner of the new fork. Select your username as the owner.
+<img width="954" height="709" alt="image" src="https://github.com/user-attachments/assets/dc508003-e9a2-4013-99a3-b985615df6c3" />
+
+4. 
