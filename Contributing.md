@@ -6,8 +6,10 @@ This document walks you through the typical GitHub workflow for contributing to 
 4. ****Open a Pull Request (PR)****
 5. ****Link your PR to an issue****
 
-Replace OWNER/REPO and similar placeholders with the actual values for this project.
-
 ## Prerequisites 
 Before you start: 
 * Complete the required setup for your [development environment](https://github.com/druidengine/druid/wiki/Developer-Environment)
+
+## Fork the repository
+1. Go to the GitHub page of [druid](https://github.com/druidengine/druid)
+2. Click the **Fork** button in the top-right corner
