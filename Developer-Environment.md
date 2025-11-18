@@ -96,6 +96,21 @@ code
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/3a13d96d-70b8-41e3-ac3b-5c0a8e439828" />
 
+## Git
+
+1. **Install Git:**
+
+```bash
+sudo apt install git
+```
+2. **Verify version**:
+
+```bash
+git --version
+```
+<img alt="image" src="https://github.com/user-attachments/assets/d73edc97-5c10-41e5-8d4c-0305839f3ae0" />
+
+
 ## GCC
 
 Install g++
