@@ -43,6 +43,8 @@
      ```
    - You should see the installed Git version.
 
+<img alt="image" src="https://github.com/user-attachments/assets/2b1482b4-4370-44a6-9a2f-2bcec2afbd89" />
+
 ---
 
 ### CMake
