@@ -85,17 +85,12 @@
 
 # Linux (Ubuntu)
 
-# Linux (Ubuntu)
-
 ## Visual Studio Code
 
-1. **Install VS Code:**
-   [x64](https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64)
-   [arm64](https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-arm64)
+Follow installation instructions found [here](https://code.visualstudio.com/docs/setup/linux#_install-vs-code-on-linux).
 
-   ```bash
-   wget https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64
-   sudo dpkg -i code_1.106.1-1763289434_arm64.deb
-   ```
+
+
+
 
 
