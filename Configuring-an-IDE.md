@@ -1,4 +1,4 @@
-# [Visual Studio](https://github.com/druidengine/druid/wiki/ide-visual-studio)
+- [Visual Studio](https://github.com/druidengine/druid/wiki/ide-visual-studio)
 - [Visual Studio Code](https://github.com/druidengine/druid/wiki/ide-visual-studio-code)
 - [CLion](https://github.com/druidengine/druid/wiki/ide-clion)
 
