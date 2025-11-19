@@ -5,6 +5,12 @@
 - [Compiling for Linux]()
 - [Compiling for MacOS]()
 
+# Configuring an IDE
+
+- [Visual Studio]()
+- [Visual Studio Code]()
+- [CLion]()
+
 # Reference
 
 ## C++
