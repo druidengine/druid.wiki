@@ -1,8 +1,7 @@
 # Getting Started
 
-## Development Environment
-
-## Configuring an IDE
+- [Development Environment]()
+- [Configuring an IDE](https://github.com/druidengine/druid/wiki/configuring-an-ide)
 
 # Reference
 
