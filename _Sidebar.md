@@ -15,7 +15,4 @@
 
 # Style and Standards
 
-# References
-
 - [cpp-core-guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
-- [cmake](https://github.com/druidengine/druid/wiki/cmake)
