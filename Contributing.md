@@ -1,4 +1,3 @@
-# Contributing
 This document walks you through the typical GitHub workflow for contributing to this project:
 1. **Fork the repository**
 2. **Create a feature branch**
