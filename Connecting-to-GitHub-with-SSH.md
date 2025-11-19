@@ -5,7 +5,7 @@ Before you start:
 * Complete the required setup for your [development environment](https://github.com/druidengine/druid/wiki/Developer-Environment).
 
 # Create an SSH key for your account
-Open a shell/powershell and run:
+Open a shell and run:
 ```bash
 ssh-keygen -t ed25519 -C "your_personal_email@example.com" -f ~/.ssh/id_ed25519_druid
 ```
@@ -17,11 +17,14 @@ find ~/.ssh/id_ed25519_druid ~/.ssh/id_ed25519_druid.pub
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/2d08a154-0b90-4c86-8342-46a3705c8ced" />
 
-# Windows
+# Add the Keys to Your SSH Agent
+macOS:
+```bash
+eval "$(ssh-agent -s)" ssh-add ~/.ssh/id_ed25519_druid
+```
+<img alt="image" src="https://github.com/user-attachments/assets/6617f244-de4f-4ad5-979b-edaadf7c31c5" />
 
-# MacOS
 
-# Linux
 
 
 
