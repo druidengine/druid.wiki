@@ -1,7 +1,9 @@
-# Getting Started
+# Building from Source
 
-- [Development Environment]()
-- [Configuring an IDE](https://github.com/druidengine/druid/wiki/configuring-an-ide)
+- [Compiling for Windows]()
+- [Compiling for Linux]()
+- [Compiling for MacOS]()
+- [Compiling for Android]()
 
 # Reference
 
