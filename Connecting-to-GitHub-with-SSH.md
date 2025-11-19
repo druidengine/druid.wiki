@@ -24,6 +24,16 @@ eval "$(ssh-agent -s)" ssh-add ~/.ssh/id_ed25519_druid
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/6617f244-de4f-4ad5-979b-edaadf7c31c5" />
 
+Windows Git Bash:
+```bash
+eval $(ssh-agent -s) ssh-add ~/.ssh/id_ed25519_druid
+```
+
+Linux:
+```baseh
+ssh-add ~/.ssh/id_ed25519_druid
+```
+
 
 
 
