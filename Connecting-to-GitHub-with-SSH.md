@@ -15,6 +15,11 @@ ssh-keygen -t ed25519 -C "your_personal_email@example.com" -f ~/.ssh/id_ed25519_
 <img alt="image" src="https://github.com/user-attachments/assets/ba3abd46-a623-4557-87c1-60501c521745" />
 
 When prompted to enter a passphrase for the key, press `enter`. Verify the key was generated successfully by running:
+```bash
+find ~/.ssh/id_ed25519_druid ~/.ssh/id_ed25519_druid.pub
+```
+<img alt="image" src="https://github.com/user-attachments/assets/2d08a154-0b90-4c86-8342-46a3705c8ced" />
+
 
 
 
