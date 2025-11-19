@@ -10,9 +10,11 @@ Before you start:
 ## Create an SSH key for your account
 Open a shell and run:
 ```bash
-ssh-keygen -t ed25519 -C "your_personal_email@example.com" -f ~/.ssh/id_ed25519_personal
+ssh-keygen -t ed25519 -C "your_personal_email@example.com" -f ~/.ssh/id_ed25519_druid
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/e872fb17-6e68-4e2e-b318-268f358b0bbe" />
+Verify the key was generated successfully by running:
+
 
 
 
