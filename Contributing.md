@@ -26,7 +26,7 @@ Before you start:
 
 ## Clone your fork
 From your machine, open BASH/Powershell:
-1. Clone your fork:
+1. Clone your fork.
 ```bash
 git clone https://github.com/<your-username>/druid.git
 ```
