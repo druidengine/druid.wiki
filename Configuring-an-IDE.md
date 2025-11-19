@@ -1,6 +1,6 @@
-- [Visual Studio](https://github.com/druidengine/druid/wiki/ide-visual-studio.md)
-- [Visual Studio Code(https://github.com/druidengine/druid/wiki/ide-visual-studio-code.md)
-- [CLion](https://github.com/druidengine/druid/wiki/ide-clion.md)
+- [Visual Studio](https://github.com/druidengine/druid/wiki/ide-visual-studio)
+- [Visual Studio Code](https://github.com/druidengine/druid/wiki/ide-visual-studio-code)
+- [CLion](https://github.com/druidengine/druid/wiki/ide-clion)
 
 
 ## Visual Studio 2022
