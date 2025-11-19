@@ -41,6 +41,12 @@ cat ~/.ssh/id_ed25519_druid
 ```
 <img alt="image" src="https://github.com/user-attachments/assets/eef95953-13bd-4d20-9492-5d81b443f264" />
 
+On the top right corner of GitHub, go to:
+
+Profile -> Settings -> SSH and GPG keys -> New SSH Key
+<img alt="image" src="https://github.com/user-attachments/assets/a7635e4a-e599-4712-8c22-50723d36deb0" />
+
+
 
 
 
