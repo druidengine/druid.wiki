@@ -1,4 +1,4 @@
-This document walks you through the typical GitHub workflow for contributing to this project:
+This page walks you through the typical GitHub workflow for contributing to this project:
 1. **Fork the repository**
 2. **Create a feature branch**
 3. **Make and test your changes**
