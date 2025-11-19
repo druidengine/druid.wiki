@@ -11,6 +11,10 @@
 - [Visual Studio Code]()
 - [CLion]()
 
+# Architecture
+
+# Style and Standards
+
 # References
 
 - [cpp-core-guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines)
