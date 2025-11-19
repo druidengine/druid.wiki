@@ -3,7 +3,6 @@
 - [Compiling for Windows]()
 - [Compiling for Linux]()
 - [Compiling for MacOS]()
-- [Compiling for Android]()
 
 # Reference
 
