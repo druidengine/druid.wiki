@@ -7,8 +7,8 @@ This page walks you through the typical GitHub workflow for contributing to this
 
 ## Prerequisites 
 Before you start: 
-* Complete the required setup for your [development environment](https://github.com/druidengine/druid/wiki/Developer-Environment)
-* Complete the required setup for [connecting to GitHub with SSH](https://github.com/druidengine/druid/wiki/Connecting-to-GitHub-with-SSH)
+* Complete the required setup for your [development environment](https://github.com/druidengine/druid/wiki/Developer-Environment).
+* Complete the required setup for [connecting to GitHub with SSH](https://github.com/druidengine/druid/wiki/Connecting-to-GitHub-with-SSH).
 
 ## Fork the repository
 1. Go to the GitHub page of [druid](https://github.com/druidengine/druid).
