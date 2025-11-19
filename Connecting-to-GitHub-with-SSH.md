@@ -12,8 +12,9 @@ Open a shell and run:
 ```bash
 ssh-keygen -t ed25519 -C "your_personal_email@example.com" -f ~/.ssh/id_ed25519_druid
 ```
-<img alt="image" src="https://github.com/user-attachments/assets/e872fb17-6e68-4e2e-b318-268f358b0bbe" />
-Verify the key was generated successfully by running:
+<img alt="image" src="https://github.com/user-attachments/assets/ef535ccd-3221-40d8-b8de-465ef0f978bf" />
+
+When prompted to enter a passphrase for the key, press `enter`. Verify the key was generated successfully by running:
 
 
 
