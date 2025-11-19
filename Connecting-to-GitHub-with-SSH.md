@@ -30,9 +30,18 @@ eval $(ssh-agent -s) ssh-add ~/.ssh/id_ed25519_druid
 ```
 
 Linux:
-```baseh
+```bash
 ssh-add ~/.ssh/id_ed25519_druid
 ```
+
+# Add the Public Keys to GitHub
+Copy the contents of the public key:
+```bash
+cat ~/.ssh/id_ed25519_druid
+```
+<img alt="image" src="https://github.com/user-attachments/assets/eef95953-13bd-4d20-9492-5d81b443f264" />
+
+
 
 
 
