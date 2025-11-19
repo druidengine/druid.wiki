@@ -1,4 +1,9 @@
-# Windows
+# Configuring an IDE
+
+- [Visual Studio](https://github.com/druidengine/druid/wiki/ide-visual-studio.md)
+- [Visual Studio Code(https://github.com/druidengine/druid/wiki/ide-visual-studio-code.md)
+- [CLion](https://github.com/druidengine/druid/wiki/ide-clion.md)
+
 
 ## Visual Studio 2022
 
