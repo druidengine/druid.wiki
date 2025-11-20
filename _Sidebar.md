@@ -11,7 +11,22 @@
 - [Visual Studio Code]()
 - [CLion]()
 
-<summary> # Pull Request Workflow </summary>
+# Pull Request Workflow
+<details>
+  <summary>Click to expand</summary>
+  <p>This is the content of the dropdown.</p>
+  <ul>
+    <li>You can include</li>
+    <li>various HTML elements</li>
+    <li>inside the dropdown.</li>
+  </ul>
+  <pre><code>
+    // Code blocks also work
+    function example() {
+      console.log("Hello, GitHub!");
+    }
+  </code></pre>
+</details>
 
 # Architecture
 
