@@ -14,9 +14,9 @@
 <details>
   <summary>Contributing Workflow</summary>
   <ul>
-    <li>Contributing Code</li>
-    <li>Pull Request Workflow</li>
-    <li>Pull Request Review Process</li>
+    <li>[Contributing Code]()</li>
+    <li>[Pull Request Workflow]()</li>
+    <li>[Pull Request Review Process]()</li>
   </ul>
 </details>
 
