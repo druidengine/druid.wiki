@@ -1,5 +1,5 @@
 # Downloading the Project Source Code
-Before building the druidengine system and compiling druid, you need to download the source code. The source code is hosted on GitHub at [druidengine/druid](https://github.com/druidengine/druid). You will need to clone the druidengine source code using the `git` version control system. 
+Before diving into the druidengine build system and compiling druid, you need to download the source code. The source code is hosted on GitHub at [druidengine/druid](https://github.com/druidengine/druid). You will need to clone the druidengine source code using the `git` version control system. 
 
 If you are compiling for contributions or Pull Requests, please follow the guidelines outlined in the [Pull Request workflow]().
 
