@@ -5,28 +5,14 @@
 - [Compiling for MacOS]()
 
 # Configuring an IDE
+- Visual Studio
+- Visual Studio Code
+- CLion
 
-    <li><a href="">Visual Studio</a></li>
-    <li><a href="">Visual Studio Code</a></li>
-    <li><a href="">CLion</a></li>
-  </ul>
-</details>
-
-<br>
-
-<details>
-  <summary>
-    <div style="font-size: 2rem; font-weight: 700; display: inline-block;">
-      Contributing Workflow
-    </div>
-  </summary>
-  <ul>
-    <li><a href="https://github.com/druidengine/druid/wiki/Contributing-Code">Contributing Code</a></li>
-    <li><a href="https://github.com/druidengine/druid/wiki/Pull-Request-Workflow">Pull Request Workflow</a></li>
-    <li><a href="https://github.com/druidengine/druid/wiki/Pull-Request-Review-Process">Pull Request Review Process</a></li>
-  </ul>
-</details>
-
+# Contributing Workflow
+- [Contributing Code](https://github.com/druidengine/druid/wiki/Contributing-Code)
+- [Pull Request Workflow](https://github.com/druidengine/druid/wiki/Pull-Request-Workflow)
+- [Pull Request Review](https://github.com/druidengine/druid/wiki/Pull-Request-Review-Process)
 
 # Architecture
 
