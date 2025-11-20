@@ -1,8 +1,8 @@
 # Building from Source
 - [Getting the Source](https://github.com/druidengine/druid/wiki/Getting-the-Source)
-- [Compiling for Windows]()
-- [Compiling for Linux]()
-- [Compiling for MacOS]()
+- [Compiling for Windows](https://github.com/druidengine/druid/wiki/Compiling-for-Windows)
+- [Compiling for Linux](https://github.com/druidengine/druid/wiki/Compiling-for-Linux)
+- [Compiling for MacOS](https://github.com/druidengine/druid/wiki/Compiling-for-MacOS)
 
 # Configuring an IDE
 - [Visual Studio]()
