@@ -1,6 +1,6 @@
 # Building from Source
 
-- [Getting the source]()
+- [Getting the source](https://github.com/druidengine/druid/wiki/Getting-the-Source)
 - [Compiling for Windows]()
 - [Compiling for Linux]()
 - [Compiling for MacOS]()
