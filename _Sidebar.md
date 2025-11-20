@@ -11,7 +11,7 @@
 - [Visual Studio Code]()
 - [CLion]()
 
-# Pull Request Workflow
+<summary> # Pull Request Workflow </summary>
 
 # Architecture
 
