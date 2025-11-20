@@ -12,7 +12,7 @@
 - [CLion]()
 
 <details>
-  <summary>Contributing Workflow</summary>
+  <summary><h1>Contributing Workflow<h1></summary>
   <ul>
     <li><a href="https://github.com/druidengine/druid/wiki/Contributing-Code">Contributing Code</a></li>
     <li><a href="https://github.com/druidengine/druid/wiki/Pull-Request-Workflow">Pull Request Workflow</a></li>
