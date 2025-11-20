@@ -1,5 +1,9 @@
 <details>
-  <summary><span style="font-size:2.5em; font-weight:700;">Building from Source</span></summary>
+  <summary>
+    <h2 style="display:inline-block; margin:0; padding:0; font-size:2em;">
+      Building from Source
+    </h2>
+  </summary>
   <ul>
     <li><a href="https://github.com/druidengine/druid/wiki/Getting-the-Source">Getting the Source</a></li>
     <li><a href="">Compiling for Windows</a></li>
@@ -8,7 +12,11 @@
   </ul>
 </details>
 <details>
-  <summary><span style="font-size:2.5em; font-weight:700;">Configuring an IDE</span></summary>
+  <summary>
+    <h2 style="display:inline-block; margin:0; padding:0; font-size:2em;">
+      Configuring an IDE
+    </h2>
+  </summary>
   <ul>
     <li><a href="">Visual Studio</a></li>
     <li><a href="">Visual Studio Code</a></li>
@@ -16,7 +24,11 @@
   </ul>
 </details>
 <details>
-  <summary><span style="font-size:2.5em; font-weight:700;">Contributing Workflow</span></summary>
+  <summary>
+    <h2 style="display:inline-block; margin:0; padding:0; font-size:2em;">
+      Contributing Workflow
+    </h2>
+  </summary>
   <ul>
     <li><a href="https://github.com/druidengine/druid/wiki/Contributing-Code">Contributing Code</a></li>
     <li><a href="https://github.com/druidengine/druid/wiki/Pull-Request-Workflow">Pull Request Workflow</a></li>
