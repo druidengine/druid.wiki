@@ -1,15 +1,25 @@
-# Building from Source
+<details>
+  <summary>
+    <h1>Building from Source</h1>
+  </summary>
+  <ul>
+    <li><a href="https://github.com/druidengine/druid/wiki/Getting-the-Source">Getting the Source</a></li>
+    <li><a href="">Compiling for Windows</a></li>
+    <li><a href="">Compiling for Linux</a></li>
+    <li><a href="">Compiling for MacOS</a></li>
+  </ul>
+</details>
 
-- [Getting the source](https://github.com/druidengine/druid/wiki/Getting-the-Source)
-- [Compiling for Windows]()
-- [Compiling for Linux]()
-- [Compiling for MacOS]()
-
-# Configuring an IDE
-
-- [Visual Studio]()
-- [Visual Studio Code]()
-- [CLion]()
+<details>
+  <summary>
+    <h1>Configuring an IDE</h1>
+  </summary>
+  <ul>
+    <li><a href="">Visual Studio</a></li>
+    <li><a href="">Visual Studio Code</a></li>
+    <li><a href="">CLion</a></li>
+  </ul>
+</details>
 
 <details>
   <summary>
