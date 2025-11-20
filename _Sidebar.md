@@ -5,9 +5,9 @@
 - [Compiling for MacOS]()
 
 # Configuring an IDE
-- Visual Studio
-- Visual Studio Code
-- CLion
+- [Visual Studio]()
+- [Visual Studio Code]()
+- [CLion]()
 
 # Contributing Workflow
 - [Contributing Code](https://github.com/druidengine/druid/wiki/Contributing-Code)
