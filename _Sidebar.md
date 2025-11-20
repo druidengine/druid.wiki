@@ -1,26 +1,11 @@
-<details>
-  <summary>
-    <div style="font-size: 2rem; font-weight: 700; display: inline-block;">
-      Building from Source
-    </div>
-  </summary>
-  <ul>
-    <li><a href="https://github.com/druidengine/druid/wiki/Getting-the-Source">Getting the Source</a></li>
-    <li><a href="">Compiling for Windows</a></li>
-    <li><a href="">Compiling for Linux</a></li>
-    <li><a href="">Compiling for MacOS</a></li>
-  </ul>
-</details>
+# Building from Source
+- [Getting the Source](https://github.com/druidengine/druid/wiki/Getting-the-Source)
+- [Compiling for Windows]()
+- [Compiling for Linux]()
+- [Compiling for MacOS]()
 
-<br>
+# Configuring an IDE
 
-<details>
-  <summary>
-    <div style="font-size: 2rem; font-weight: 700; display: inline-block;">
-      Configuring an IDE
-    </div>
-  </summary>
-  <ul>
     <li><a href="">Visual Studio</a></li>
     <li><a href="">Visual Studio Code</a></li>
     <li><a href="">CLion</a></li>
