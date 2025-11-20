@@ -14,7 +14,7 @@
 <details>
   <summary>Contributing Workflow</summary>
   <ul>
-    <li><a href="">Contributing Code</a></li>
+    <li><a href="https://github.com/druidengine/druid/wiki/Contributing-Code">Contributing Code</a></li>
     <li><a href="https://github.com/druidengine/druid/wiki/Pull-Request-Workflow">Pull Request Workflow</a></li>
     <li><a href="">Pull Request Review Process</a></li>
   </ul>
