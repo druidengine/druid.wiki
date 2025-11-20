@@ -9,7 +9,6 @@
     <li><a href="">Compiling for MacOS</a></li>
   </ul>
 </details>
-
 <details>
   <summary>
     <h1>Configuring an IDE</h1>
@@ -20,7 +19,6 @@
     <li><a href="">CLion</a></li>
   </ul>
 </details>
-
 <details>
   <summary>
     <h1>Contributing Workflow</h1>
