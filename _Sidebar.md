@@ -1,5 +1,5 @@
 <details>
-  <summary><span style="font-size:1.8em; font-weight:600;">Building from Source</span></summary>
+  <summary><span style="font-size:24px; font-weight:600;">Building from Source</span></summary>
   <ul>
     <li><a href="https://github.com/druidengine/druid/wiki/Getting-the-Source">Getting the Source</a></li>
     <li><a href="">Compiling for Windows</a></li>
