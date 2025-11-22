@@ -7,4 +7,8 @@
 
 # Downloading Druid Source
 
-Refer to [Getting the source]()
+```bash
+git clone https://github.com/druidengine/engine
+```
+
+Refer to [Getting the source](https://github.com/druidengine/druid/wiki/Getting-the-Source) for detailed instructions.
