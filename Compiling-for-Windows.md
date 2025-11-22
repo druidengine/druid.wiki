@@ -12,3 +12,20 @@ git clone https://github.com/druidengine/engine
 ```
 
 Refer to [Getting the source](https://github.com/druidengine/druid/wiki/Getting-the-Source) for detailed instructions.
+
+From here on an assumption is made that Druid was cloned to `C:\druid`.
+
+# Configuring Druid 
+
+CMake is used to configure the project. This can be done via the Command Line Interface (CLI) or the Graphical User Interface (GUI).
+
+```bash
+cmake --preset x64-windows-msvc-debug
+```
+
+# Building Druid
+
+
+```bash
+cmake --build --preset x64-windows-msvc-debug
+```
