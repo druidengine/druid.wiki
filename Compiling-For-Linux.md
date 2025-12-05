@@ -13,7 +13,7 @@ git clone https://github.com/druidengine/engine
 
 Refer to [Getting the source](https://github.com/druidengine/druid/wiki/Getting-the-Source) for detailed instructions.
 
-From here on an assumption is made that Druid was cloned to `/home/<username>/dev/druid`.
+From here on an assumption is made that Druid was cloned to `/home/<username>/dev/druid` using [Ubuntu Desktop](https://ubuntu.com/download/desktop) operating system.
 
 # Configuring Druid 
 
