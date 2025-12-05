@@ -30,6 +30,16 @@ sudo update-alternatives --install /usr/bin/llvm-profdata llvm-profdata /usr/bin
 sudo update-alternatives --install /usr/bin/llvm-cov llvm-cov /usr/bin/llvm-cov-20 200
 ```
 
+Verify configuration is successful
+
+```bash
+g++ --version
+```
+
+```bash
+clang++ --version
+```
+
 ## Install Druid Dependencies
 
 ```bash
