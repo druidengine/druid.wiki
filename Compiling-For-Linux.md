@@ -7,6 +7,8 @@
 
 # Install Tools and Dependencies
 
+## Install Compilers and Tools
+
 ```bash
 sudo apt update -y
 sudo apt upgrade -y
