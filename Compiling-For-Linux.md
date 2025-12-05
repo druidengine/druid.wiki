@@ -5,7 +5,7 @@
 - [CMake](https://cmake.org) version 3.31 or later. CMake is used for cross-platform build configurations and is supported by the [vcpkg](https://github.com/microsoft/vcpkg) package manager.
 - **Optional** [Visual Studio Code](https://code.visualstudio.com/). Druid optionally supports development via ninja build and Visual Studio Code.
 
-# Install Tools
+# Install Tools and Dependencies
 
 ```bash
 sudo apt update -y
