@@ -63,3 +63,14 @@ This will create a reference named upstream pointing to the original druidengine
 # Rebasing
 
 # Deleting a Git Branch
+Once the pull request is merged, there is one last step: delete the pull request branch. There will not be any issues if you do not, but it is good practice. This will need to be done twice, once locally and again for the remote branch on GitHub.
+
+To delete the pull request branch, use this command:
+```bash
+git branch -d <branch-name>
+```
+
+Next, to delete the remote branch on GitHub, use this command:
+```bash
+git push origin -d <branch-name>
+```
