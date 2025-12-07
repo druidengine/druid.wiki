@@ -35,7 +35,10 @@ You can then clone your fork. To clone your fork from GitHub, use the following 
 git clone https://github.com/<your-username>/druid.git
 ```
 
-After 
+After, move into the druid directory using the `cd` command:
+```bash
+cd druid
+```
 
 # Branching
 
