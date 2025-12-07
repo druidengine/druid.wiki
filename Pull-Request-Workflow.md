@@ -49,6 +49,31 @@ git fetch upstream
 This will create a reference named upstream pointing to the original druidengine/druid repository. This will be useful when you'd like to pull new commits from its main branch to update your fork. You only need to do the above steps once, as long as you keep that local druid folder (which you can move around if you want, the relevant metadata is hidden in its .git subfolder).
 
 # Branching
+By default, git clone should put you on the main branch of your fork (origin). To start your own feature development, create a feature branch:
+```bash
+git branch <feature-branch-name>
+git checkout <feature-branch-name>
+```
+
+These commands are equivalent to:
+```bash
+git checkout -b <feature-branch-name>
+```
+
+To go back to the main branch, use:
+```
+git checkout main
+```
+
+To see the current branch, use the following command:
+```bash
+git branch
+```
+
+Please always go back to the main branch before creating a new branch, since your current branch will serve as the base for the new one. Alternatively, you can specify a custom base branch after the new branch's name:
+```bash
+git checkout -b <feature-branch-name> main
+```
 
 # Updating your branch
 
