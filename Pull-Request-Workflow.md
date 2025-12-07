@@ -16,10 +16,18 @@ The `main` branch hosts active development for the next major engine version. It
 
 ### Feature branches
 
-
-
-
 # Forking and Cloning
+The first step is to fork the [druid](https://github.com/druidengine/druid) repository. To do so, you will need to have a GitHub account and be logged in. In the top right corner of the repository's GitHub page, you should see the **`Fork`** button as shown below:
+<img alt="image" src="https://github.com/user-attachments/assets/61a07376-bade-4538-ba26-9c1d72c0efd6" />
+
+Click it, and you should be redirected to a GitHub page to create your own fork. Next, click the **`Owner`** button to make the destination namespace of the new fork. Select your username as the destination:
+<img alt="image" src="https://github.com/user-attachments/assets/bbf66d36-deaa-4e3d-be9d-fff94adbbceb" />
+
+Finally, click the **`Create fork`** button at the bottom-right corner to create the new fork. GitHub will create a copy of the druid repo at the previously specified namespace `https://github.com/<your-username>/druid`
+<img alt="image" src="https://github.com/user-attachments/assets/4ff2013a-d9c3-4f65-bd74-c6fbccb8f81b" />
+
+GitHub will redirect you to the newly created fork GitHub page. Ensure the fork was created successfully. Check that the top-left corner has **`your-username / druid`**.
+<img alt="image" src="https://github.com/user-attachments/assets/81932a52-9d27-4b9f-b0e1-4e9e0c9937c6" />
 
 # Branching
 
