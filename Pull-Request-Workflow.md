@@ -78,6 +78,9 @@ git checkout -b <feature-branch-name> main
 # Updating your branch
 
 # Making Changes
+By default, changes are unstaged. The staging area is a layer between your working directory (where you make your modifications) and the local Git repository (which contains commits and metadata in the `.git` folder). To bring changes from the working directory to the Git repository, you need to stage them with the `git add` command and then commit them with the `git commit` command.
+
+There are various commands you should know to review your current work, before staging, while it is staged, and after it has been committed. Please see the [Git Cheat Sheet](https://git-scm.com/cheat-sheet).
 
 # Pushing changes to Remote
 
