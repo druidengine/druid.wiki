@@ -40,6 +40,14 @@ After, move into the druid directory using the `cd` command:
 cd druid
 ```
 
+Set up a reference to the original repository that was forked by using the following commands:
+```bash
+git remote add upstream https://github.com/druidengine/druid
+git fetch upstream
+```
+
+This will create a reference named upstream pointing to the original druidengine/druid repository. This will be useful when you'd like to pull new commits from its main branch to update your fork. You only need to do the above steps once, as long as you keep that local druid folder (which you can move around if you want, the relevant metadata is hidden in its .git subfolder).
+
 # Branching
 
 # Updating your branch
