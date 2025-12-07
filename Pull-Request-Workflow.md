@@ -12,10 +12,6 @@ Our Git branches are organized to support stable engine releases, feature develo
 ### `main` branch
 The `main` branch hosts active development for the next major engine version. It moves quickly, may be unstable at times, and serves as the default target for most pull requests. All new features, refactors, optimizations, and internal improvements should be based on this branch unless specifically noted otherwise.
 
-### Stable branches
-
-### Feature branches
-
 # Forking
 The first step is to fork the [druid](https://github.com/druidengine/druid) repository. To do so, you will need to have a GitHub account and be logged in. In the top right corner of the repository's GitHub page, you should see the **`Fork`** button as shown below:
 <img alt="image" src="https://github.com/user-attachments/assets/61a07376-bade-4538-ba26-9c1d72c0efd6" />
