@@ -101,10 +101,6 @@ There are various commands you should know to review your current work, before s
 
 # Issuing a Pull Request
 
-# Modifying a Pull Request
-
-# Rebasing
-
 # Deleting a Git Branch
 Once the pull request is merged, there is one last step: delete the pull request branch. There will not be any issues if you do not, but it is good practice. This will need to be done twice, once locally and again for the remote branch on GitHub.
 
