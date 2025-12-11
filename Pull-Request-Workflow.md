@@ -72,6 +72,25 @@ git checkout -b <feature-branch-name> main
 ```
 
 # Updating your branch
+You don't need to update your branch the first time after you fork the upstream repository; however, if you find that your fork's main branch is behind the upstream's main branch, other contributors' pull requests may have been merged in the meantime. 
+
+To avoid conflicts between your new feature and the latest changes in the upstream branch, you should update your local branch by pull from upstream:
+```bash
+git pull --rebase upstream main
+```
+
+Using --rebase ensures that any local commits you’ve made are replayed on top of the updated upstream history. This keeps your branch clean and makes your pull request reflect only your changes relative to the current upstream master.
+During the rebase, Git may pause if your commits touch code that has also changed upstream. In that case, resolve the merge conflicts in your text editor, stage the fixes, and continue with:
+```bash
+git rebase --continue
+```
+
+Please just repeat if additional conflicts appear until the rebase finishes.
+If anything feels confusing during a rebase (it happens to everyone early on), you can safely stop and return to your previous state using:
+```bash
+git rebase --abort
+```
+This restores your branch to its state before the rebase.
 
 # Making Changes
 By default, changes are unstaged. The staging area is a layer between your working directory (where you make your modifications) and the local Git repository (which contains commits and metadata in the `.git` folder). To bring changes from the working directory to the Git repository, you need to stage them with the `git add` command and then commit them with the `git commit` command.
