@@ -97,8 +97,6 @@ By default, changes are unstaged. The staging area is a layer between your worki
 
 There are various commands you should know to review your current work, before staging, while it is staged, and after it has been committed. Please see the [Git Cheat Sheet](https://git-scm.com/cheat-sheet).
 
-# Pushing changes to Remote
-
 # Issuing a Pull Request
 
 # Deleting a Git Branch
